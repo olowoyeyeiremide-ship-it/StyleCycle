@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #2f3e35;
+    background-color: #fffaf5;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+    border-bottom: 1px solid #eee;
+}
+
+header h1 {
+    color: #50785b;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #50785b;
+}
+
+
+/* Hero Section */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(
+        135deg,
+        #eef5ed,
+        #fff5f0
+    );
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #c56b7a;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 58px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #2f3e35;
+}
+
+.hero p:not(.tagline) {
+    font-size: 19px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+button {
+    border: none;
+    background-color: #50785b;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3d6047;
+    transform: translateY(-2px);
+}
+
+
+/* Problem Section */
+
+.problem {
+    text-align: center;
+    padding: 90px 15%;
+    background-color: white;
+}
+
+.problem h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.problem p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    color: #666;
+}
+
+
+/* How It Works */
+
+.how-it-works {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.step {
+    background-color: white;
+    padding: 35px 25px;
+    border-radius: 20px;
+    width: 30%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.step span {
+    font-size: 45px;
+}
+
+.step h3 {
+    margin: 15px 0 10px;
+    color: #50785b;
+}
+
+
+/* SDG Section */
+
+.sdg-section {
+    padding: 90px 12%;
+    background-color: #eaf3e8;
+}
+
+.sdg-section div {
+    max-width: 750px;
+}
+
+.sdg-section h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.sdg-section p:not(.tagline) {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+/* About / Call To Action */
+
+.about {
+    text-align: center;
+    padding: 90px 10%;
+    background-color: #fff5f0;
+}
+
+.about h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #2f3e35;
+    color: white;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 8%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        width: 90%;
+    }
+
+}
